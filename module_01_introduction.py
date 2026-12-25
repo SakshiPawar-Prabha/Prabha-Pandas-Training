@@ -39,7 +39,6 @@ print("Average Marks:", df["Marks"].mean())
 
 print("Maximum Marks:", df["Marks"].max())
 
-print("Minimum Marks:", df["Marks"].min())
 
 # Topic 2: Installation
 
